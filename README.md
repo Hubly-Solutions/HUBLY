@@ -1,31 +1,32 @@
 <div align="center">
-
-# HUBLY
-
-### Gestão de marketplaces para vendedores
-
-Uma visão unificada para acompanhar vendas, finanças, anúncios, estoque, atendimento e desempenho do seu negócio online.
-
-[Conheça o HUBLY](https://hubly.dev.br)
-
+  <img src="media/hubly-logo.png" alt="HUBLY" width="210" />
+  <h1>HUBLY</h1>
+  <p><strong>Mais clareza para gerir vendas em marketplaces.</strong></p>
+  <p><a href="https://hubly.dev.br">Conheça o HUBLY</a></p>
 </div>
 
----
+![Ilustração conceitual do HUBLY: gestão de vendas, anúncios, estoque e atendimento](media/hero.svg)
 
-## Mais clareza para a operação
+<p align="center"><sub>Ilustração original para apresentação; não representa dados reais de uma conta.</sub></p>
 
-O HUBLY reúne informações e ferramentas importantes para quem vende em marketplaces, reduzindo a dispersão entre planilhas, telas e tarefas do dia a dia.
+## A operação do seller em uma visão única
 
-| Área | Visão geral |
-| --- | --- |
-| **Vendas e finanças** | Acompanhamento de pedidos, faturamento, custos e indicadores. |
-| **Anúncios e catálogo** | Organização de anúncios, produtos e ações comerciais. |
-| **Estoque e preços** | Recursos para acompanhar disponibilidade e operação dos produtos. |
-| **Atendimento** | Centralização de perguntas, mensagens e rotinas de relacionamento. |
-| **Análise de desempenho** | Indicadores e relatórios para apoiar decisões do negócio. |
+O HUBLY ajuda vendedores a organizar as principais rotinas do comércio em marketplaces. Em vez de alternar entre tarefas e indicadores dispersos, o lojista encontra uma visão conectada de vendas, catálogo, estoque, atendimento e desempenho.
+
+### O que reúne
+
+- **Vendas e finanças:** acompanhe pedidos, faturamento, custos e indicadores do negócio.
+- **Anúncios e catálogo:** organize produtos, anúncios e ações comerciais.
+- **Estoque e preços:** tenha recursos para acompanhar disponibilidade e operação dos produtos.
+- **Atendimento:** mantenha perguntas e mensagens próximas da rotina de vendas.
+- **Análise:** consulte métricas e relatórios para orientar as próximas decisões.
 
 O Mercado Livre é o foco principal do produto, que também contempla módulos voltados à Shopee e à Amazon.
 
+## Acesse
+
+[**Visite hubly.dev.br →**](https://hubly.dev.br)
+
 ## Sobre este repositório
 
-Este repositório é a página pública de apresentação do HUBLY. O código-fonte e os materiais internos do produto são mantidos em um repositório privado.
+Este é o espaço público de apresentação do HUBLY. Ele contém apenas este README e materiais visuais de marca/apresentação. O código-fonte e os materiais internos continuam no repositório privado do projeto.
