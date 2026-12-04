@@ -1,2 +1,5 @@
 # HUBLY
-Apresentacao publica do projeto HUBLY. Codigo-fonte mantido em repositorio privado.
+
+Projeto da Hubly Softwares.
+
+Este repositório público serve somente como apresentação. O código-fonte e os materiais internos permanecem no repositório privado correspondente.
