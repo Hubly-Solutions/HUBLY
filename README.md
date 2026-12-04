@@ -2,7 +2,7 @@
 
 # HUBLY
 
-### Gestão de marketplaces em um só painel
+### Gestão de marketplaces para vendedores
 
 Uma visão unificada para acompanhar vendas, finanças, anúncios, estoque, atendimento e desempenho do seu negócio online.
 
@@ -12,9 +12,9 @@ Uma visão unificada para acompanhar vendas, finanças, anúncios, estoque, aten
 
 ---
 
-## Mais clareza para a operação do seller
+## Mais clareza para a operação
 
-O HUBLY foi pensado para reduzir a dispersão entre planilhas, telas e tarefas do dia a dia. O painel reúne informações e ferramentas importantes para quem vende em marketplaces.
+O HUBLY reúne informações e ferramentas importantes para quem vende em marketplaces, reduzindo a dispersão entre planilhas, telas e tarefas do dia a dia.
 
 | Área | Visão geral |
 | --- | --- |
@@ -24,7 +24,7 @@ O HUBLY foi pensado para reduzir a dispersão entre planilhas, telas e tarefas d
 | **Atendimento** | Centralização de perguntas, mensagens e rotinas de relacionamento. |
 | **Análise de desempenho** | Indicadores e relatórios para apoiar decisões do negócio. |
 
-O Mercado Livre é o foco principal do produto, com módulos complementares planejados para operações na Shopee e na Amazon.
+O Mercado Livre é o foco principal do produto, que também contempla módulos voltados à Shopee e à Amazon.
 
 ## Sobre este repositório
 
